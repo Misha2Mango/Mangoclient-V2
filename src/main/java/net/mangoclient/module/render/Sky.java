@@ -21,7 +21,7 @@ public class Sky extends Module {
 			default -> 1000L;
 		};
 		// Client-side only: your real world time is untouched.
-		mc.world.setTimeOfDay(t);
+			mc.world.setTime(t);
 		if (clear.value) {
 			mc.world.setRainGradient(0f);
 			mc.world.setThunderGradient(0f);
