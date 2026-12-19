@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "net.mangoclient.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"CameraMixin",
+		"EntityMixin",
+		"GameRendererAccessor",
+		"HeldItemRendererMixin",
+		"KeyboardInputMixin",
+		"MinecraftClientAccessor",
+		"ParticleManagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
